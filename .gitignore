@@ -1,0 +1,36 @@
+# Compiled Java output
+out/
+bin/
+build/
+target/
+*.class
+
+# Packaged archives and third-party JARs (see lib/README.md)
+*.jar
+*.war
+*.ear
+!lib/README.md
+
+# Local database credentials & environment files
+db.properties
+.env
+.env.*
+
+# IDE and editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs and JVM crash files
+*.log
+hs_err_pid*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini

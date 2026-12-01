@@ -1,0 +1,9 @@
+# Copy this file to db.properties and fill in your local MySQL credentials.
+# Do NOT commit db.properties to version control.
+db.url=jdbc:mysql://localhost:3306/airport_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=your_mysql_password_here
+
+# Optional server network overrides (defaults: 0.0.0.0 and port 5000)
+# server.host=0.0.0.0
+# server.port=5000
